@@ -1,0 +1,34 @@
+{
+  "size": {
+    "w": 1750,
+    "h": 2100
+  },
+  "layers": [
+    {
+      "id": "default",
+      "name": "Default",
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "markers": [],
+  "bases": [
+    "y_Assets/Carnath Roadhouse - Upstairs.jpg"
+  ],
+  "overlays": [],
+  "activeBase": "y_Assets/Carnath Roadhouse - Upstairs.jpg",
+  "measurement": {
+    "displayUnit": "km",
+    "scales": {},
+    "customUnitPxPerUnit": {},
+    "travelTimePresetIds": [],
+    "travelDaysEnabled": false
+  },
+  "pinSizeOverrides": {},
+  "grids": [],
+  "panClamp": true,
+  "drawLayers": [],
+  "drawings": [],
+  "secondScreen": {},
+  "textLayers": []
+}

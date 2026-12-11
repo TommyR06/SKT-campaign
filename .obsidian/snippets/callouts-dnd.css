@@ -1,0 +1,14 @@
+.callout[data-callout="session-event"] {
+    --callout-color: #96e7da;
+    --callout-icon: bookmark;
+}
+
+.callout[data-callout="session-missed-event"] {
+    --callout-color: #e79b96;
+    --callout-icon: bookmark-off;
+}
+
+.callout[data-callout="foldable-monster"] {
+    --callout-color: #66a366;
+    --callout-icon: rat;
+}

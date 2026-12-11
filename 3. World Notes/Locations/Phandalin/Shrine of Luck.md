@@ -1,0 +1,1 @@
+Tempio dedicato a [[Tymora]] a [[Phandalin]]. Spesso vi si trova [[Sorella Garaele]].

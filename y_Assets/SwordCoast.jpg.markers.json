@@ -1,0 +1,179 @@
+{
+  "size": {
+    "w": 10200,
+    "h": 6600
+  },
+  "layers": [
+    {
+      "id": "default",
+      "name": "Default",
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "markers": [
+    {
+      "type": "pin",
+      "id": "marker_lge2im",
+      "x": 0.4245255215680674,
+      "y": 0.252686670300458,
+      "layer": "default",
+      "link": "Phandalin",
+      "iconKey": "circle-info",
+      "tooltip": "",
+      "scaleLikeSticker": true
+    },
+    {
+      "type": "pin",
+      "id": "marker_cxbhww",
+      "x": 0.4136769397949826,
+      "y": 0.2673570613500886,
+      "layer": "default",
+      "link": "Leilon",
+      "iconKey": "circle-info",
+      "tooltip": "",
+      "scaleLikeSticker": true
+    },
+    {
+      "type": "pin",
+      "id": "marker_fsmmeg",
+      "x": 0.4263764737789551,
+      "y": 0.29206758351078727,
+      "layer": "default",
+      "link": "Carnath Roadhouse",
+      "iconKey": "circle-info",
+      "tooltip": "",
+      "scaleLikeSticker": true
+    },
+    {
+      "type": "pin",
+      "id": "marker_81hc2d",
+      "x": 0.42049066744192287,
+      "y": 0.3139648595370796,
+      "layer": "default",
+      "link": "Thornhold",
+      "iconKey": "circle-info",
+      "tooltip": "",
+      "scaleLikeSticker": true
+    },
+    {
+      "type": "pin",
+      "id": "marker_26vtxb",
+      "x": 0.45059777501070725,
+      "y": 0.36958539523924616,
+      "layer": "default",
+      "link": "Waterdeep",
+      "iconKey": "circle-info",
+      "tooltip": "",
+      "scaleLikeSticker": true
+    },
+    {
+      "type": "pin",
+      "id": "marker_jp5a9n",
+      "x": 0.4645018325601785,
+      "y": 0.3744717806803865,
+      "layer": "default",
+      "link": "Nightstone",
+      "iconKey": "circle-info",
+      "tooltip": "",
+      "scaleLikeSticker": true
+    },
+    {
+      "type": "pin",
+      "id": "marker_hqg0r9",
+      "x": 0.4489639461796137,
+      "y": 0.3484028308038445,
+      "layer": "default",
+      "link": "Rassalantar",
+      "iconKey": "circle-info",
+      "tooltip": "",
+      "scaleLikeSticker": true
+    }
+  ],
+  "bases": [
+    {
+      "path": "y_Assets/SwordCoast.jpg"
+    }
+  ],
+  "overlays": [],
+  "activeBase": "y_Assets/SwordCoast.jpg",
+  "measurement": {
+    "displayUnit": "km",
+    "scales": {
+      "y_Assets/SwordCoast.jpg": 444.0660990250873
+    },
+    "customUnitPxPerUnit": {},
+    "travelTimePresetIds": [
+      "tt-9cts2l"
+    ],
+    "travelDaysEnabled": true,
+    "metersPerPixel": 444.0660990250873
+  },
+  "pinSizeOverrides": {},
+  "grids": [],
+  "panClamp": true,
+  "drawLayers": [
+    {
+      "id": "draw_hpbdiy",
+      "name": "Drawings",
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "drawings": [],
+  "secondScreen": {
+    "showGrids": true
+  },
+  "textLayers": [],
+  "deleted": [
+    {
+      "id": "undo_noopyp",
+      "label": "Delete circle",
+      "createdAt": "2026-08-22T17:25:18.993Z",
+      "payload": {
+        "kind": "drawing",
+        "drawing": {
+          "id": "draw_p8t9xt",
+          "layerId": "draw_hpbdiy",
+          "kind": "circle",
+          "visible": true,
+          "circle": {
+            "cx": 0.42526180791311474,
+            "cy": 0.25514933608371854,
+            "r": 0.009572019983407298
+          },
+          "style": {
+            "strokeColor": "#3348e6",
+            "strokeWidth": 2,
+            "fillColor": "#838ddd",
+            "fillOpacity": 0.15,
+            "fillPattern": "solid",
+            "label": "test area",
+            "regionHoverPreview": true
+          }
+        },
+        "index": 0
+      }
+    },
+    {
+      "id": "undo_zyn7vk",
+      "label": "Delete pin",
+      "createdAt": "2026-08-22T15:51:29.453Z",
+      "payload": {
+        "kind": "marker",
+        "marker": {
+          "type": "pin",
+          "id": "marker_o5ww05",
+          "x": 0.42408785031265156,
+          "y": 0.25385411721355844,
+          "layer": "default",
+          "link": "Phandalin",
+          "iconKey": "pinRed",
+          "tooltip": "",
+          "scaleLikeSticker": true
+        },
+        "index": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "icons": [
+    {
+      "key": "circle-info",
+      "pathOrDataUrl": "data:image/svg+xml;charset=UTF-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%20fill%3D%22%23000000%22%3E%3C!--!%20Font%20Awesome%20Free%206.4.0%20by%20%40fontawesome%20-%20https%3A%2F%2Ffontawesome.com%20License%20-%20https%3A%2F%2Ffontawesome.com%2Flicense%2Ffree%20(Icons%3A%20CC%20BY%204.0%2C%20Fonts%3A%20SIL%20OFL%201.1%2C%20Code%3A%20MIT%20License)%20Copyright%202023%20Fonticons%2C%20Inc.%20--%3E%3Cpath%20d%3D%22M256%20512A256%20256%200%201%200%20256%200a256%20256%200%201%200%200%20512zM216%20336h24V272H216c-13.3%200-24-10.7-24-24s10.7-24%2024-24h48c13.3%200%2024%2010.7%2024%2024v88h8c13.3%200%2024%2010.7%2024%2024s-10.7%2024-24%2024H216c-13.3%200-24-10.7-24-24s10.7-24%2024-24zm40-208a32%2032%200%201%201%200%2064%2032%2032%200%201%201%200-64z%22%2F%3E%3C%2Fsvg%3E",
+      "size": 24,
+      "anchorX": 0,
+      "anchorY": 0,
+      "defaultLink": "",
+      "inCollections": true
+    },
+    {
+      "key": "pinRed",
+      "pathOrDataUrl": "data:image/svg+xml;charset=UTF-8,%0A%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%3E%0A%20%20%3Cpath%20fill%3D%22%23d23c3c%22%20d%3D%22M12%202a7%207%200%200%200-7%207c0%205.25%207%2013%207%2013s7-7.75%207-13a7%207%200%200%200-7-7m0%209.5A2.5%202.5%200%201%201%2012%206.5a2.5%202.5%200%200%201%200%205Z%22%2F%3E%0A%3C%2Fsvg%3E",
+      "size": 24,
+      "anchorX": 0,
+      "anchorY": 0,
+      "inCollections": true
+    },
+    {
+      "key": "pinBlue",
+      "pathOrDataUrl": "data:image/svg+xml;charset=UTF-8,%0A%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2224%22%20height%3D%2224%22%20viewBox%3D%220%200%2024%2024%22%3E%0A%20%20%3Cpath%20fill%3D%22%233c62d2%22%20d%3D%22M12%202a7%207%200%200%200-7%207c0%205.25%207%2013%207%2013s7-7.75%207-13a7%207%200%200%200-7-7m0%209.5A2.5%202.5%200%201%201%2012%206.5a2.5%202.5%200%200%201%200%205Z%22%2F%3E%0A%3C%2Fsvg%3E",
+      "size": 24,
+      "anchorX": 0,
+      "anchorY": 0,
+      "inCollections": true
+    }
+  ],
+  "defaultIconKey": "pinRed",
+  "wheelZoomFactor": 1.1,
+  "panMouseButton": "left",
+  "hoverMaxWidth": 200,
+  "applyHoverPopoverSizeGlobally": false,
+  "hoverMaxHeight": 200,
+  "showLinkFileNameInTooltip": false,
+  "presets": [],
+  "stickerPresets": [],
+  "defaultWidth": "100%",
+  "defaultHeight": "480px",
+  "defaultResizable": false,
+  "defaultResizeHandle": "right",
+  "forcePopoverWithoutModKey": true,
+  "measureLineColor": "var(--text-accent)",
+  "measureLineWidth": 2,
+  "storageDefault": "json",
+  "defaultWidthWrapped": "50%",
+  "baseCollections": [],
+  "pinPlaceOpensEditor": true,
+  "libraryFilePath": "ZoomMap/library.json",
+  "faFolderPath": "z_ZoomMap/SVGs",
+  "customUnits": [],
+  "travelTimePresets": [],
+  "travelPerDay": {
+    "value": 8,
+    "unit": "h"
+  },
+  "travelRulesPacks": [
+    {
+      "id": "trp-zb2qpv",
+      "name": "Default travel rules",
+      "enabled": false,
+      "customUnits": [],
+      "terrains": [],
+      "travelTimePresets": [],
+      "travelPerDay": {
+        "value": 8,
+        "unit": "h"
+      }
+    },
+    {
+      "id": "trp-fb7i7w",
+      "name": "D&D-5.5E-SIunits",
+      "enabled": true,
+      "customUnits": [],
+      "terrains": [
+        {
+          "id": "ter-jur5uv",
+          "name": "Normal",
+          "factor": 1
+        }
+      ],
+      "travelTimePresets": [
+        {
+          "id": "tt-n9bhl8",
+          "name": "Foot - Fast",
+          "distanceValue": 6.4,
+          "distanceUnit": "km",
+          "timeValue": 1,
+          "timeUnit": "h"
+        },
+        {
+          "id": "tt-9cts2l",
+          "name": "Foot",
+          "distanceValue": 4.8,
+          "distanceUnit": "km",
+          "timeValue": 1,
+          "timeUnit": "h"
+        },
+        {
+          "id": "tt-tsiu8f",
+          "name": "Foot - Slow",
+          "distanceValue": 3.2,
+          "distanceUnit": "km",
+          "timeValue": 1,
+          "timeUnit": "h"
+        }
+      ],
+      "travelPerDayPresets": [
+        {
+          "id": "tpd-mhr495",
+          "name": "Default",
+          "value": 8,
+          "unit": "h"
+        }
+      ],
+      "travelPerDay": {
+        "value": 8,
+        "unit": "h"
+      }
+    }
+  ],
+  "defaultScaleLikeSticker": true,
+  "enableDrawing": true,
+  "preferActiveLayerInEditor": true,
+  "enableTextLayers": false,
+  "enableMeasurePro": true,
+  "enableSessionImageCache": false,
+  "showZoomButtonsHud": true,
+  "sessionImageCacheMb": 512,
+  "keepOverlaysLoaded": false,
+  "preferCanvasImagesWhenCaching": false,
+  "svgRasterMaxScale": 8,
+  "showImageIconPreviewInSettings": false,
+  "enableGrid": false,
+  "middleClickOpensLinkInNewTab": true,
+  "enableSecondScreen": false,
+  "secondScreenFolder": "ZoomMap/SecondScreen",
+  "openZoomMapNotesInReadingMode": false
+}

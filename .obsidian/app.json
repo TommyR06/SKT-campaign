@@ -1,0 +1,8 @@
+{
+  "livePreview": false,
+  "alwaysUpdateLinks": true,
+  "userIgnoreFilters": [
+    "_claude/",
+    "x_Mechanics/_index/"
+  ]
+}
