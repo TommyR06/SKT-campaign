@@ -1,0 +1,28 @@
+# Materiale di riferimento ufficiale (~2 GB, generato da TTRPG-Convert-CLI)
+**/CLI/
+
+# Indici generati da _claude/scripts/build_index.py
+x_Mechanics/_index/
+
+# Cartella SVG del plugin mappe interattive
+z_ZoomMap/
+
+# Immagini e PDF (i file .markers.json restano nel repository)
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.pdf
+
+# Windows system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.BIN/
+
+# Obsidian workspace & cache (prevents constant merge conflicts)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
