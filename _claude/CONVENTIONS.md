@@ -84,7 +84,7 @@ Regole:
 
 ## 6. Tag e marcatori
 
-- Usare `#da-verificare` su ogni contenuto incerto, da controllare con il tavolo.
+- Un contenuto incerto da controllare con il tavolo si segna con `status: bozza` nel frontmatter (sezione 4).
 - Note in evidenza: callout di Obsidian (`> [!note]-`) per mappe e materiale secondario.
 - Promemoria di sessione: le note di sessione usano evidenziazioni colorate all'inizio:
   - `==🔴 …==` per le TODO list urgenti da completare prima della prossima sessione;
