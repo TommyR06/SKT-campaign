@@ -1,6 +1,8 @@
 ---
 aliases:
   - Grizzelda
+status: bozza
+template: non specificato
 ---
 
 ![[Grizzelda Copperwraugh.png|right lp|200]]

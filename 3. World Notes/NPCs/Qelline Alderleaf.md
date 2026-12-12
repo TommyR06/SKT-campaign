@@ -1,3 +1,7 @@
+---
+status: bozza
+template: non specificato
+---
 ![[Qelline Alderleaf.jpg|right lp|200]]
 **Name**:
 **Quote (Optional)**:

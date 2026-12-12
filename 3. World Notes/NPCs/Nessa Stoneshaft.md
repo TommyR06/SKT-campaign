@@ -1,6 +1,8 @@
 ---
 aliases:
  - Nessa
+status: bozza
+template: non specificato
 ---
 
 ![[Nessa Stoneshaft.png|right lp|200]]

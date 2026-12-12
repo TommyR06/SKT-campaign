@@ -1,3 +1,7 @@
+---
+status: bozza
+template: non specificato
+---
 ![[Thornhold.webp]]
 
 > [!note]- first floor map

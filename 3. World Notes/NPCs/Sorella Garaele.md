@@ -1,6 +1,8 @@
 ---
 aliases:
  - Garaele
+status: bozza
+template: non specificato
 ---
 
 ![[Sister Garaele.jpg|right lp|200]]

@@ -1,6 +1,8 @@
 ---
 aliases:
  - Alion
+status: bozza
+template: non specificato
 ---
 
 

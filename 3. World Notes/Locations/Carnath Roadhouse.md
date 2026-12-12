@@ -1,3 +1,7 @@
+---
+status: bozza
+template: non specificato
+---
 ![[Carnath Roadhouse - 3D.jpg]]
 
 > [!note]- Battle Map Downstairs

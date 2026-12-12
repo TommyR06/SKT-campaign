@@ -1,4 +1,8 @@
-![[Grista Kettlecopp.jpg|right lp|200]]
+---
+status: bozza
+template: non specificato
+---
+![[Grista Kettlecoop.jpg|right lp|200]]
 **Name**:
 **Quote (Optional)**:
 **Appearance**: *just a quick sketch, usually focused on a single detail that will evoke the character in the players’ imagination and let them fill in the rest.*

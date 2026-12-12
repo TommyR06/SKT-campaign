@@ -2,6 +2,8 @@
 aliases:
  - Ilyra
  - Lady Ilyra Margaster
+status: bozza
+template: non specificato
 ---
 
 ![[Ilyra Margaster.png|right lp|200]]

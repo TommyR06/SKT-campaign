@@ -1,3 +1,9 @@
+---
+aliases:
+ - Mare degli Uomini Morti
+status: bozza
+template: non specificato
+---
 ![[Mere of the Dead Men.png]]
 
 

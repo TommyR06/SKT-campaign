@@ -1,6 +1,8 @@
 ---
 aliases:
  - Ardred
+status: bozza
+template: non specificato
 ---
 
 ![[Ardred Briferhew.png|right lp|200]]

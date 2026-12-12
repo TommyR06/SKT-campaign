@@ -5,6 +5,8 @@ aliases:
   - Clementine 'Clit' Jones
 obsidianUIMode: preview
 statblock: inline
+status: bozza
+template: non specificato
 ---
 
 ![[Clementine Jones.webp|right lp|200]]

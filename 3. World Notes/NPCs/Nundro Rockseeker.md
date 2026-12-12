@@ -1,6 +1,8 @@
 ---
 aliases:
  - Nundro
+status: bozza
+template: non specificato
 ---
 
 ![[Nundro Rockseeker.png|right lp|200]]

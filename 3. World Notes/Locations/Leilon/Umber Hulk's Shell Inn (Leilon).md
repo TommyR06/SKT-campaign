@@ -2,6 +2,8 @@
 aliases:
  - Umber Hulk's Shell Inn
  - Taverna del Carapace dell'Umber Hulk
+status: bozza
+template: non specificato
 ---
 
 ![[Umber Hulk's Shell Inn.png]]

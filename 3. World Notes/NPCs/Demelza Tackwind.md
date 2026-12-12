@@ -1,6 +1,8 @@
 ---
 aliases:
  - Demelza
+status: bozza
+template: non specificato
 ---
 
 ![[Demelza Tackwind.png|right lp|300]]

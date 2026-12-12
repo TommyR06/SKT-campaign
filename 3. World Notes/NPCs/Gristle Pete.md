@@ -1,6 +1,8 @@
 ---
 aliases:
  - Gristle
+status: bozza
+template: non specificato
 ---
 
 ![[Gristle Pete.png|right lp|300]]

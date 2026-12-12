@@ -2,6 +2,8 @@
 aliases:
  - Barnaby
  - Bram
+status: bozza
+template: non specificato
 ---
 
 

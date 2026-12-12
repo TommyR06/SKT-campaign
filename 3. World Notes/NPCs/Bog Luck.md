@@ -1,6 +1,8 @@
 ---
 aliases:
  - Bog 
+status: bozza
+template: non specificato
 ---
 
 ![[Bog Luck.png|right lp|200]]

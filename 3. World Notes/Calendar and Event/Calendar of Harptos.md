@@ -1,4 +1,7 @@
-
+---
+status: bozza
+template: non specificato
+---
 |                 Month                 | Name      | Common Name         | Corresponding Month |
 |:-------------------------------------:| --------- | ------------------- | ------------------- |
 |                   1                   | Hammer    | Deepwinter          | January             |

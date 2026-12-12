@@ -1,6 +1,8 @@
 ---
 aliases:
  - Stoneshaft
+status: bozza
+template: non specificato
 ---
 
 Clan di nani che vive a [[Thornhold]].

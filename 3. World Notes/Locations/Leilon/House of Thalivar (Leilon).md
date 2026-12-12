@@ -2,6 +2,8 @@
 aliases:
  - House of Thalivar
  - Casa di Thalivar
+status: bozza
+template: non specificato
 ---
 
 ![[House of Thalivar.png]]

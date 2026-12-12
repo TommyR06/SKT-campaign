@@ -1,6 +1,8 @@
 ---
 aliases:
  - Gregory
+status: bozza
+template: non specificato
 ---
 
 ![[Generic_NPC.png|right lp|200]]

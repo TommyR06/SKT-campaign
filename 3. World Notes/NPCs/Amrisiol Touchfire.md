@@ -1,4 +1,7 @@
-
+---
+status: bozza
+template: non specificato
+---
 **Name**: Amrisiol Touchfire
 **Appearance**: Middle aged woman with light brown hair from where two slightly pointy ears appear. Her green eyes seem yonger than her age.
 **Roleplaying**: 

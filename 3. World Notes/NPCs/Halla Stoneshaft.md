@@ -1,6 +1,8 @@
 ---
 aliases:
  - Halla
+status: bozza
+template: non specificato
 ---
 
 ![[Halla Stoneshaft.png|right lp|200]]

@@ -1,6 +1,8 @@
 ---
 aliases:
  - Ostra
+status: bozza
+template: non specificato
 ---
 
 

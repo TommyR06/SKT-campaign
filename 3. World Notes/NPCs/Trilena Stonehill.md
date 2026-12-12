@@ -1,4 +1,7 @@
-
+---
+status: bozza
+template: non specificato
+---
 ---
 aliases:
   - Trilena

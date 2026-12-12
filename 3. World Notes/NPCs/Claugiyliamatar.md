@@ -4,6 +4,8 @@ aliases:
  - Old Gnawbone
  - Vecchia Rosicchiaossa
  - La Signora del Kryptgarden
+status: bozza
+template: non specificato
 ---
 
 ![[Claugiyliamatar.png|right lp|200]]

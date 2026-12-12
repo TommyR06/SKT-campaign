@@ -1,3 +1,7 @@
+---
+status: bozza
+template: non specificato
+---
 ![[Harbin Wester.jpg|right lp|200]]
 **Name**:
 **Quote (Optional)**:

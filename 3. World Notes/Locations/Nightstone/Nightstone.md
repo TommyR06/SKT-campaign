@@ -1,3 +1,7 @@
+---
+status: bozza
+template: non specificato
+---
 Prodotti tipici:
 - Crayfish pescati nel canale che circonda il villaggio
 

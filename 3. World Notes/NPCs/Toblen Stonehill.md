@@ -1,3 +1,7 @@
+---
+status: bozza
+template: non specificato
+---
 ![[Toblen Stonehill.jpg|right lp|200]]
 
 **Name**: Toblen Stonehhil

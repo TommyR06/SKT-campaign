@@ -1,3 +1,7 @@
+---
+status: bozza
+template: non specificato
+---
 ![[Tymora.png|400]]
 
 The goddess of good luck and adventures. 

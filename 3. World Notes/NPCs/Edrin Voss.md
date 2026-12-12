@@ -1,6 +1,8 @@
 ---
 aliases:
  - Edrin
+status: bozza
+template: non specificato
 ---
 
 ![[Edrin Voss.png|right lp|200]]

@@ -1,3 +1,7 @@
+---
+status: bozza
+template: non specificato
+---
 Perfect for a quick encounter with a shady tavern dealer or a literal fiend. It is incredibly fast, simple, and asymmetric. [[1](https://www.youtube.com/shorts/jC3KyR6Jdnk)]
 
 - **What you need:** 4d6 total. 

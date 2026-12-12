@@ -1,4 +1,7 @@
-
+---
+status: bozza
+template: non specificato
+---
 ```zoommap
 image: y_Assets/Leilon.png
 # markers is optional; defaults to <image>.markers.json

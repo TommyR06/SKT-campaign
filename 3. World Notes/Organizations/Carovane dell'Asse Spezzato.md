@@ -1,3 +1,7 @@
+---
+status: bozza
+template: non specificato
+---
 Compagnia commerciale che opera lungo la [[High Road]] partendo da [[Waterdeep]].
 
 Non si tratta di una ricca gilda nobiliare, ma di gente che lavora sodo, affronta il fango e i pericoli della costa e non ha paura di sporcarsi le mani.

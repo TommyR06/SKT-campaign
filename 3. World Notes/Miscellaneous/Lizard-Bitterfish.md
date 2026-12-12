@@ -1,3 +1,7 @@
+---
+status: bozza
+template: non specificato
+---
 Specialitá di [[Leilon]] essicato con il sale.
 Tipo di pesce che si trova nel [[Mere of Dead Men]].
 Lizardfolks ne vanno ghiotti e lo mangiano crudo.

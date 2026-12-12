@@ -1,6 +1,8 @@
 ---
 aliases:
  - Durnik
+status: bozza
+template: non specificato
 ---
 
 ![[Durnik Stoneshaft.png|right lp|200]]

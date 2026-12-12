@@ -1,6 +1,8 @@
 ---
 aliases:
  - Nhalam
+status: bozza
+template: non specificato
 ---
 
 ![[Nhalam Moka.png|right lp|200]]
