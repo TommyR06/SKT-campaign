@@ -45,23 +45,23 @@ Stato alla data del cleanup di 1. Party, 2. Campaign Notes e 3. World Notes.
 
 ## 2. Campaign Notes/Session 0 (2)
 - [ ] 2. Campaign Notes/Session 0/Recap Previous Campaign.md — template: non specificato — suggerito: da decidere (nota di incontro)
-- [ ] 2. Campaign Notes/Session 0/Session 0.md — template: non specificato — suggerito: Session Note (Lazy DM)
+- [ ] 2. Campaign Notes/Session 0/Session 0.md — template: non specificato — suggerito: template sessione da creare
 
 ## 2. Campaign Notes/Session 1 (2)
 - [ ] 2. Campaign Notes/Session 1/Session 1 - Encounter Swamp.md — template: non specificato — suggerito: da decidere (nota di incontro)
-- [ ] 2. Campaign Notes/Session 1/Session 1.md — template: non specificato — suggerito: Session Note (Lazy DM)
+- [ ] 2. Campaign Notes/Session 1/Session 1.md — template: non specificato — suggerito: template sessione da creare
 
 ## 2. Campaign Notes/Session 2 (2)
 - [ ] 2. Campaign Notes/Session 2/Session 2 - Encounter Carnath Roadhouse.md — template: non specificato — suggerito: da decidere (nota di incontro)
-- [ ] 2. Campaign Notes/Session 2/Session 2.md — template: non specificato — suggerito: Session Note (Lazy DM)
+- [ ] 2. Campaign Notes/Session 2/Session 2.md — template: non specificato — suggerito: template sessione da creare
 
 ## 2. Campaign Notes/Session 3 (3)
 - [ ] 2. Campaign Notes/Session 3/Session 3 - Encounter Carnath Roadhouse.md — template: non specificato — suggerito: da decidere (nota di incontro)
 - [ ] 2. Campaign Notes/Session 3/Session 3 - Encounter Rapimento sulla Scogliera.md — template: non specificato — suggerito: da decidere (nota di incontro)
-- [ ] 2. Campaign Notes/Session 3/Session 3.md — template: non specificato — suggerito: Session Note (Lazy DM)
+- [ ] 2. Campaign Notes/Session 3/Session 3.md — template: non specificato — suggerito: template sessione da creare
 
 ## 2. Campaign Notes/Session 4 (1)
-- [ ] 2. Campaign Notes/Session 4/Session 4.md — template: non specificato — suggerito: Session Note (Lazy DM)
+- [ ] 2. Campaign Notes/Session 4/Session 4.md — template: non specificato — suggerito: template sessione da creare
 
 ## 3. World Notes/Calendar and Event (1)
 - [ ] 3. World Notes/Calendar and Event/Calendar of Harptos.md — template: non specificato — suggerito: da decidere
