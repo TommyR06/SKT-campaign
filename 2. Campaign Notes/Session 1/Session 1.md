@@ -1,3 +1,7 @@
+---
+status: bozza
+template: non specificato
+---
 
 ==🔵Dai Items nuovi: Rod Krieg, Bow Arvydas, Armor Draciar, Sword Draciar==
 ==🔵Parla di come gestire viaggio in-game==
@@ -47,7 +51,7 @@ Tra gli ospiti intenti a mangiare e bere in questo momento possono distinguere u
 **Information to share**:
 - [ ] **Alion** o **Grizzelda**: Solo pochi mercanti attraversano la città in questi giorni poiché l'inverno é alle porte. Un hafling studioso proveniente da [[Neverwinter]] é partito qualche giorno prima, e poi ci sono commercianti di [[Lizard-Bitterfish]] che ancora vanno e vengono per fare gli ultimi rifornimenti prima dell'inverno. Uno di questi partito questa mattina con un piccolo carro trainata da un asino. Entrambi si stavano dirigendo verso [[Waterdeep]] e dormivano al [[Umber Hulk's Shell Inn (Leilon)|Umber Hulk's Shell Inn]].
 - [x] **Chiunque**: Il nome della locanda deriva dalla storia di come [[Alion Malwyn]] è arrivato a [[Leilon]]. Camminavano troppo vicino al [[Mare degli Uomini Morti]] quando furono attaccati da [[lizardfolk-sovereign-xmm|Lizardfolk]] con archi. Probabilmente, trovò il carapace rimanente di un [[umber-hulk-xmm|Umber Hulk]] e lo usò come scudo mentre fuggiva. La conchiglia è ancora visibile dietro il bancone.
-- [x] **Demelza**: Ha ricevuto notizia dal capitano di una nave diretta a [[Waterdeep]] che era riuscito a fatica a fuggire dall'attacco di una grande nave a Nord. Apparentemente, avevano anche trovato lo scafo ribaltato di un'altra barca mercantile non troppo lontano. Sembra che qualcuno si sia messo a fare il pirata. [[Demelza Tackwind|Demelza]] dubita che siano un'equipaggio dei Capitani di [[Luskan]]. Non si spingono a Sud di [[Neverwinter]] e per di piú la [[Lord Aliance]] dovrebbe avere raggiunto accordi con loro. Lei teme che questo possa avere ripercussioni negative sul commercio per [[Leilon]] in primavera se non viene debellato in tempo!
+- [x] **Demelza**: Ha ricevuto notizia dal capitano di una nave diretta a [[Waterdeep]] che era riuscito a fatica a fuggire dall'attacco di una grande nave a Nord. Apparentemente, avevano anche trovato lo scafo ribaltato di un'altra barca mercantile non troppo lontano. Sembra che qualcuno si sia messo a fare il pirata. [[Demelza Tackwind|Demelza]] dubita che siano un'equipaggio dei Capitani di [[Luskan]]. Non si spingono a Sud di [[Neverwinter]] e per di piú la [[Lord Alliance]] dovrebbe avere raggiunto accordi con loro. Lei teme che questo possa avere ripercussioni negative sul commercio per [[Leilon]] in primavera se non viene debellato in tempo!
 
 **End**: Raccolte le informazioni, i PCs possono andare a dormire e ripartire la mattina dopo.
 

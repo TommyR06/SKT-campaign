@@ -1,3 +1,7 @@
+---
+status: bozza
+template: non specificato
+---
 
 ==🟠Sottolinea che debbano aver tenuto conto degli spell che sono stati usati==
 
@@ -42,7 +46,7 @@ Li lascia poi nelle loro stanze e li invita ad unirsi a chi al momento é nella 
 
 
 > [!session-events] Event
-> [[Lyra Belacqua|Lyra]], [[Krieg Zamok]], [[Cahir]] e [[Arvydas]] vanno in stanza da [[Bog Luck]] per vedere la sua collezione di libri. Fanno amicizia e ricevono tutti gli input sui libri. [[Krieg Zamok]], [[Lyra Belacqua]] e [[Arvydas]] riconoscono l'autore Maestro [[Ellard Veth]] di [[Silverymoon]] che anche [[Reylight]] gli aveva fatto studiare. É famoso per essere noioso! Comunque scoprono esistenza di **Ordening** e differenza con società dei Draghi. [[Lyra Belacqua]] dice a [[Bog Luck]] che se passano delle persone che dicono di essere **Horizon Weaver**, di dirgli che "*Velvet é stata qui*" (cosí come aveva fatto a [[Leilon]]). [[Persia]] e [[Draciar]] incontrano [[Ostra Thistleflame]] e [[Nhalam Moka]] e ricevono l'ingaccio. [[Draciar]] impara la ricetta di [[Nhalam Moka]]. [[Ostra Thistleflame]] parla delle sue ricerche ma sembra che sia ancora all'inizio.
+> [[Lyra Belacqua|Lyra]], [[Krieg Zamok]], [[Cahir]] e [[Arvydas]] vanno in stanza da [[Bog Luck]] per vedere la sua collezione di libri. Fanno amicizia e ricevono tutti gli input sui libri. [[Krieg Zamok]], [[Lyra Belacqua]] e [[Arvydas]] riconoscono l'autore Maestro [[Ellard Veth]] di [[Silverymoon]] che anche [[Rayleigh]] gli aveva fatto studiare. É famoso per essere noioso! Comunque scoprono esistenza di **Ordening** e differenza con società dei Draghi. [[Lyra Belacqua]] dice a [[Bog Luck]] che se passano delle persone che dicono di essere **Horizon Weaver**, di dirgli che "*Velvet é stata qui*" (cosí come aveva fatto a [[Leilon]]). [[Persia]] e [[Draciar]] incontrano [[Ostra Thistleflame]] e [[Nhalam Moka]] e ricevono l'ingaccio. [[Draciar]] impara la ricetta di [[Nhalam Moka]]. [[Ostra Thistleflame]] parla delle sue ricerche ma sembra che sia ancora all'inizio.
 
 [[Bog Luck]] si dimostra interessato di storia naturale e conoscenze legate ai draghi della regione. Parlando con il party rivela molte informazioni sui Draghi ed i Giganti appena scopre che hanno visto la [[Claugiyliamatar|Vecchia Rosicchiaossa]].
 

@@ -1,3 +1,7 @@
+---
+status: bozza
+template: non specificato
+---
 # Homebrew Rules
 Avvisali sulle [[Homebrew Rules]] che hai deciso.
 

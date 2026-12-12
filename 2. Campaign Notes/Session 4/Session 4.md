@@ -1,3 +1,7 @@
+---
+status: bozza
+template: non specificato
+---
 
 ==🔵Pensa a questione delle stagioni se vuoi approfondirla==
 ==🔴Prossima sessione é primo Bastion Turn!==

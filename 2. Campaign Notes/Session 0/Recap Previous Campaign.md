@@ -1,8 +1,12 @@
+---
+status: bozza
+template: non specificato
+---
 
 
 Questa storia narra di eventi accaduti più di dieci anni fa. Correva l'anno 1481 DR, poco dopo che l'eruzione del Monte Hotenow aveva lacerato la città di Neverwinter. Fu allora che un gruppo di avventurieri dai trascorsi più disparati si ritrovò coinvolto, per ragioni diverse, in una missione affidata da Gundren Rockseeker, esploratore e minatore. Il suo incarico era semplice, almeno in apparenza: aiutare lui e i suoi due fratelli a trasportare alcuni antichi artefatti, rinvenuti durante il loro ultimo scavo, fino alla più vicina impresa commerciale sicura.
 
-Questo insolito gruppo era composto da [[Persia]] e [[Anastrianna]], due giovani elfe drow che avevano voltato le spalle alle crudeli tradizioni del loro popolo per diventare ferventi seguaci di Shar; [[Draciar]] e [[Raebrim]], due fratelli dragonborn, mercenari dall'aspetto minaccioso ma dal cuore buono; [[Arvidas]], un elfo chierico di Corellon, dedito ad aiutare gli oppressi, chiunque fossero; [[Theralion]], un paladino umano di Helm e voce della giustizia del gruppo; e infine [[Rayleigh]], un giovane umano dalla mente brillante e da una misteriosa predisposizione alla magia.
+Questo insolito gruppo era composto da [[Persia]] e [[Anastrianna]], due giovani elfe drow che avevano voltato le spalle alle crudeli tradizioni del loro popolo per diventare ferventi seguaci di Shar; [[Draciar]] e [[Raebrim]], due fratelli dragonborn, mercenari dall'aspetto minaccioso ma dal cuore buono; [[Arvydas]], un elfo chierico di Corellon, dedito ad aiutare gli oppressi, chiunque fossero; [[Theralion]], un paladino umano di Helm e voce della giustizia del gruppo; e infine [[Rayleigh]], un giovane umano dalla mente brillante e da una misteriosa predisposizione alla magia.
 
 Gundren era partito in anticipo verso Phandalin insieme al suo amico [[Sildar]] Hallwinter, promettendo di aspettare lì il gruppo, nei pressi del luogo in cui era stata scoperta la caverna.
 

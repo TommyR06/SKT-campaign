@@ -1,3 +1,7 @@
+---
+status: bozza
+template: non specificato
+---
 
 
 > [!note]- Carnath Roadhouse - Downstairs

@@ -1,3 +1,7 @@
+---
+status: bozza
+template: non specificato
+---
 
 ==🔵Pensa a questione delle stagioni se vuoi approfondirla==
 ==🟠Definisci meglio interno di Thornhold e dinamiche dell'incontro==

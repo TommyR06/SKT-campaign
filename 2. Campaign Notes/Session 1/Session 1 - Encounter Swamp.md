@@ -1,6 +1,8 @@
 ---
 obsidianUIMode: preview
 statblock: inline
+status: bozza
+template: non specificato
 ---
 ```zoommap
 image: y_Assets/swamp_battle.jpg
