@@ -129,6 +129,21 @@ Regole:
 - Le pagine del remix sono conversioni grezze da HTML: contengono ancora intestazioni, loghi e sezioni di commento del sito. Non vanno ripulite senza richiesta.
 - Claude usa questi file per la trama di riferimento e li cita con un link, senza ricopiarne il testo nelle note di gioco.
 
+### 8c. Dati dei personaggi per bilanciare gli incontri
+
+Quando si preparano incontri o si valuta la difficoltà di uno scontro, Claude legge i dati dei personaggi da queste fonti, in quest'ordine:
+
+- **`1. Party/<Nome>/<Nome>.md`**: la scheda in tabelle (sezioni *Scheda*, *Caratteristiche*, *Abilità*, *Attacchi*, *Incantesimi*, *Tratti*). Per Arvydas, Cahir, Draciar, Krieg Zamok, Lyra Belacqua e Persia è la fonte principale. Le schede PDF (`Scheda-*.pdf`) sono l'originale e non si modificano.
+- **`1. Party/Character lv 5 notes.md`** e **`1. Party/Party's Magic Item.md`**: livello comune del gruppo, oggetti magici e note generali.
+- Se una scheda è incompleta (es. CA o PF vuoti), Claude lo segnala e non stima il valore.
+- Raebrim, Rayleigh, Theralion e Anastrianna non sono personaggi giocanti attuali: non entrano nei calcoli di difficoltà.
+
+Uso di questi dati:
+- Claude può calcolare la difficoltà dell'incontro (budget di XP, moltiplicatore per numero di nemici) con i PF, la CA, i tiri salvezza e i danni della scheda.
+- Le statistiche dei mostri vanno cercate in `x_Mechanics/_index/bestiary.md` o nei `bestiary/*-custom.md`. Se un mostro non è in questi file, Claude lo chiede prima di inventarne le statistiche (sezione 11).
+- Per rendere lo scontro più interessante, Claude può proporre idee tattiche (terreno, obiettivi alternativi, rinforzi, minacce ambientali) legate ai punti di forza e debolezza dei personaggi. Sono proposte da approvare, non fatti di campagna: non si scrivono in una nota senza richiesta.
+- Ogni giudizio sulla difficoltà è indicativo: il tavolo decide.
+
 ## 9. Modifiche e sicurezza
 
 - **Non eliminare né sovrascrivere una nota senza conferma esplicita.**
