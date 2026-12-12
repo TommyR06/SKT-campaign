@@ -19,8 +19,9 @@ Questo file descrive come è organizzato il vault della campagna e come Claude d
 | `3. World Notes/` | Il mondo. Sottocartelle: `Calendar and Event/` (calendario di Harptos), `Deity/`, `Locations/`, `Miscellaneous/`, `NPCs/`, `Organizations/`. | Enciclopedia del mondo. Ogni entità ha una nota propria, collegata con `[[ ]]`. |
 | `4. Rules Notes/` | Regole della casa: `Homebrew Rules.md`, `Bladesinger.md`, `Important Rules and Tables.md`, `Special Facilities.md`. | Regole non ufficiali o riassunti usati al tavolo. |
 | `x_Mechanics/` | `bestiary/`: statblock personalizzati (`*-custom.md`) nel formato del plugin statblock. `CLI/`: materiale ufficiale scaricato da 5e.tools. `_index/`: un indice per ogni cartella di `CLI/`, generato dallo script. | `bestiary/` è scrivibile su richiesta. **`CLI/` è di sola lettura** e va consultato tramite gli indici (vedi sezione 8). `_index/` si rigenera con lo script, non a mano. |
+| `v_Riferimenti/` | Testi di riferimento per la trama: `SKT ufficiale/` (campagna ufficiale, 18 file in inglese, da `x_Mechanics/CLI/adventures/storm-kings-thunder/`) e `SKT remix/` (le 24 pagine di The Alexandrian con le modifiche alla campagna, numerate e rinominate). | **Sola lettura per Claude.** Si consulta per la trama, ma non è canone: la campagna può discostarsi (sezione 8b). |
 | `y_Assets/` | Immagini (mappe, ritratti, immagini di luoghi) e file `.markers.json` accanto alle mappe interattive. | Solo riferimenti dalle note. Claude non modifica le immagini. |
-| `z_Templates/` | Modelli di nota: `NPC Template.md`, `Session Note (Lazy DM).md`, `Insert City.md`, `Insert Scene.md`, `Insert Event.md`, `Insert Map.md`, `Insert Monster.md`, `Insert Monster (Custom).md`. | Da copiare per ogni nuova nota (sezione 7). |
+| `w_Templates/` | Modelli di nota: `NPC Template.md`, `Session Note (Lazy DM).md`, `Insert City.md`, `Insert Scene.md`, `Insert Event.md`, `Insert Map.md`, `Insert Monster.md`, `Insert Monster (Custom).md`. | Da copiare per ogni nuova nota (sezione 7). |
 | `z_ZoomMap/` | Cartella `SVGs/` usata dal plugin mappe interattive. | Non modificare. Esclusa da git. |
 | `.obsidian/` | Configurazione di Obsidian e dei plugin (sezione 13). | Solo lettura per Claude. |
 | `_claude/` | Questo file, altre istruzioni e lo script `scripts/build_index.py`. | Escluso da Obsidian (`userIgnoreFilters`) e dalle ricerche di Claude sulle note di gioco. |
@@ -48,7 +49,7 @@ Le note esistenti usano il frontmatter YAML solo in parte. Quando si crea una no
 aliases:
   - Nome alternativo
 status: bozza                  # vedi valori sotto
-template: NPC Template         # file in z_Templates/ usato per crearla
+template: NPC Template         # file in w_Templates/ usato per crearla
 obsidianUIMode: preview        # solo per note con statblock
 statblock: inline              # solo per note con statblock
 ---
@@ -93,7 +94,7 @@ Regole:
 
 ## 7. Template e struttura delle note
 
-Per ogni nota nuova, partire dal template corrispondente in `z_Templates/`:
+Per ogni nota nuova, partire dal template corrispondente in `w_Templates/`:
 
 - **NPC** → `NPC Template.md`: Name, Quote (opzionale), Appearance (un dettaglio, non una descrizione completa), Roleplaying (un manierismo), Background (lo stretto necessario), Key Info (opzionale). Ritratto con `![[Nome.png|right lp|200]]`. Nelle note già esistenti lo schema può variare: rispettare la nota corrente.
 - **Luogo** → `Insert City.md` (città/villaggio) o `Insert Map.md` (mappa): blocco `zoommap` con l'immagine in `y_Assets/`, poi **Population**, **Ruler**, **Notes**, e le liste `# NPCs:` e `# Locations:` con i link.
@@ -107,7 +108,7 @@ Regole:
 - Non rimuovere sezioni del template. Se una sezione non serve, lasciarla con `—`.
 - Mantenere i segnaposto `_..._` finché non vengono compilati.
 - **Coerenza**: ogni nota del suo tipo deve seguire il template corrispondente. Claude controlla che le note nuove e quelle modificate ne rispettino la struttura e segnala le deviazioni.
-- **Template mancante**: se per un tipo di nota non esiste un template in `z_Templates/`, Claude lo chiede prima di procedere e propone una bozza da approvare, invece di inventare una struttura.
+- **Template mancante**: se per un tipo di nota non esiste un template in `w_Templates/`, Claude lo chiede prima di procedere e propone una bozza da approvare, invece di inventare una struttura.
 - **Template modificato**: se un template cambia, Claude se ne accorge e chiede se applicare la modifica anche alle note create con la versione precedente (quelle con il campo `template` corrispondente). Non aggiorna le note esistenti senza risposta.
 
 ## 8. Materiale ufficiale (`x_Mechanics/CLI/`)
@@ -117,6 +118,16 @@ Regole:
 - Gli indici sono generati da `_claude/scripts/build_index.py` (Python 3, nessuna libreria esterna). Per rigenerarli, dalla radice del vault: `python _claude\scripts\build_index.py`. Rigenerare dopo ogni aggiornamento di `CLI/`. Non modificarli a mano.
 - Il materiale CLI non si copia nelle note: si linka. Solo i mostri personalizzati vanno in `bestiary/`.
 - Materiale nuovo da 5e.tools: chiedere conferma prima di aggiungerlo.
+
+### 8b. Riferimenti di trama (`v_Riferimenti/`)
+
+- `SKT ufficiale/` è la campagna *Storm King's Thunder* così come pubblicata: punto di partenza ("baseline"). Il file `storm-kings-thunder.md` è l'indice dei capitoli.
+- `SKT remix/` contiene le modifiche di The Alexandrian alla campagna. Sono le versioni modificate: quando una scena o un personaggio della nostra campagna differisce dall'ufficiale, la causa è di solito lì.
+- I file sono in inglese, come l'originale. Le note di gioco restano in italiano (sezione 1): quando si cita un passo ufficiale, si riassume in italiano e si linka il file.
+- Nomi dei file del remix: `NN - Titolo.md`, dove `NN` è il numero originale della pagina (`01` … `24`). Il titolo è quello della pagina. Per la lista completa vedi `v_Riferimenti/SKT remix/`.
+- Le immagini non sono copiate: i file ufficiali le richiamano da `x_Mechanics/CLI/adventures/storm-kings-thunder/img/`, quindi questa cartella deve esistere perché le immagini si vedano.
+- Le pagine del remix sono conversioni grezze da HTML: contengono ancora intestazioni, loghi e sezioni di commento del sito. Non vanno ripulite senza richiesta.
+- Claude usa questi file per la trama di riferimento e li cita con un link, senza ricopiarne il testo nelle note di gioco.
 
 ## 9. Modifiche e sicurezza
 
@@ -153,6 +164,7 @@ Regole:
   - `x_Mechanics/_index/` (indici generati);
   - immagini (`*.png`, `*.jpg`, `*.jpeg`, `*.webp`, `*.gif`) e PDF (`*.pdf`);
   - i file di workspace e cache di Obsidian.
+- `v_Riferimenti/` **non è ancora in `.gitignore`**. Il testo è copyrighted e non va pubblicato: serve una decisione dell'utente (vedi sezione 11) prima di aggiungerla a `.gitignore`. Finché non è decisa, i file risultano non tracciati nel repository.
 - I file `.markers.json` delle mappe **restano nel repository**: sono piccoli e contengono i marker delle mappe interattive.
 - Claude non esegue comandi git sul computer dell'utente: i commit e i push li fa l'utente dall'ambiente locale.
 
@@ -167,7 +179,7 @@ Letta da `.obsidian/`. Claude non la modifica.
   - `obsidian-admonition`: callout personalizzati;
   - `table-editor-obsidian`: modifica delle tabelle;
   - `various-complements`, `advanced-cursors`, `obsidian-style-settings`: utilità di editing e stile.
-- **Plugin core attivi**: esplora file, ricerca, grafo, backlink, canvas, proprietà, template (cartella `z_Templates`), bases, file-recovery, page-preview, sync.
+- **Plugin core attivi**: esplora file, ricerca, grafo, backlink, canvas, proprietà, template (cartella `w_Templates`), bases, file-recovery, page-preview, sync.
 - **Impostazioni rilevanti**:
   - `alwaysUpdateLinks: true`: quando si rinomina una nota nell'app, Obsidian aggiorna tutti i link. Per rinominare, usare l'app e non Claude.
   - `userIgnoreFilters: ["_claude/"]`: la cartella `_claude/` è nascosta a Obsidian.

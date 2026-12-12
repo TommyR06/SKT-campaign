@@ -28,7 +28,9 @@ CLI_DIR = Path("x_Mechanics") / "CLI"
 INDEX_DIR = Path("x_Mechanics") / "_index"
 TAG_PREFIX = "ttrpg-cli/"
 # Pagine di indice generate dal convertitore: non sono voci del compendio.
-SKIP_CSS = {"json5e-note", "json5e-index"}
+# Attenzione: "json5e-note" e' la classe di TUTTE le pagine (anche le voci),
+# quindi qui si usa solo "json5e-index", che e' specifica delle pagine indice.
+SKIP_CSS = {"json5e-index"}
 MAX_TAG = 6       # tag generici mostrati per voce
 MAX_ALIAS = 3     # alias mostrati per voce
 
@@ -179,10 +181,14 @@ def build_rows(folder, root, campi):
             continue
         if md.stem == md.parent.name:
             continue
+        nome = heading_name(body, md.stem)
+        # Sicurezza: le pagine indice hanno come titolo "Index of ...".
+        if nome.startswith("Index of"):
+            continue
         tags = as_list(fm.get("tags"))
         rows.append({
             "slug": md.stem,
-            "nome": heading_name(body, md.stem),
+            "nome": nome,
             "campi": campi(tags, body),
             "alias": [a for a in as_list(fm.get("aliases")) if a],
             "percorso": md.relative_to(root).as_posix(),

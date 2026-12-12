@@ -7,6 +7,9 @@ x_Mechanics/_index/
 # Cartella SVG del plugin mappe interattive
 z_ZoomMap/
 
+# Riferimenti di trama: testi copyrighted (campagna ufficiale e The Alexandrian)
+v_Riferimenti/
+
 # Immagini e PDF (i file .markers.json restano nel repository)
 *.png
 *.jpg
