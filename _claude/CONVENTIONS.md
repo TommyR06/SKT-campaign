@@ -21,10 +21,10 @@ Questo file descrive come è organizzato il vault della campagna e come Claude d
 | `x_Mechanics/` | `bestiary/`: statblock personalizzati (`*-custom.md`) nel formato del plugin statblock. `CLI/`: materiale ufficiale scaricato da 5e.tools. `_index/`: un indice per ogni cartella di `CLI/`, generato dallo script. | `bestiary/` è scrivibile su richiesta. **`CLI/` è di sola lettura** e va consultato tramite gli indici (vedi sezione 8). `_index/` si rigenera con lo script, non a mano. |
 | `v_Riferimenti/` | Testi di riferimento per la trama: `SKT ufficiale/` (campagna ufficiale, 18 file in inglese, da `x_Mechanics/CLI/adventures/storm-kings-thunder/`) e `SKT remix/` (le 24 pagine di The Alexandrian con le modifiche alla campagna, numerate e rinominate). | **Sola lettura per Claude.** Si consulta per la trama, ma non è canone: la campagna può discostarsi (sezione 8b). |
 | `y_Assets/` | Immagini (mappe, ritratti, immagini di luoghi) e file `.markers.json` accanto alle mappe interattive. | Solo riferimenti dalle note. Claude non modifica le immagini. |
-| `w_Templates/` | Modelli di nota: `NPC Template.md`, `Insert City.md`, `Insert Scene.md`, `Insert Event.md`, `Insert Map.md`, `Insert Monster.md`, `Insert Monster (Custom).md`. | Da copiare per ogni nuova nota (sezione 7). |
+| `w_Templates/` | Modelli di nota: `NPC Template.md`, `Insert City.md`, `Insert Scene.md`, `Insert Event.md`, `Insert Map.md`, `Insert Missed Event.md`, `Insert Monster.md`, `Insert Monster (Custom).md`, `Session Template.md`. | Da copiare per ogni nuova nota (sezione 7). |
 | `z_ZoomMap/` | Cartella `SVGs/` usata dal plugin mappe interattive. | Non modificare. Esclusa da git. |
 | `.obsidian/` | Configurazione di Obsidian e dei plugin (sezione 13). | Solo lettura per Claude. |
-| `_claude/` | Questo file, altre istruzioni e lo script `scripts/build_index.py`. | Escluso da Obsidian (`userIgnoreFilters`) e dalle ricerche di Claude sulle note di gioco. |
+| `_claude/` | Questo file, altre istruzioni, lo script `scripts/build_index.py` con la sua guida `scripts/README.md`, e `template-tracking.md` (template da assegnare o correggere). | Escluso da Obsidian (`userIgnoreFilters`) e dalle ricerche di Claude sulle note di gioco. |
 
 Regole di posizione:
 - Una nota va nella cartella del suo tipo. Se un tipo non ha cartella, chiedere prima di crearla.
@@ -98,7 +98,7 @@ Per ogni nota nuova, partire dal template corrispondente in `w_Templates/`:
 
 - **NPC** → `NPC Template.md`: Name, Quote (opzionale), Appearance (un dettaglio, non una descrizione completa), Roleplaying (un manierismo), Background (lo stretto necessario), Key Info (opzionale). Ritratto con `![[Nome.png|right lp|200]]`. Nelle note già esistenti lo schema può variare: rispettare la nota corrente.
 - **Luogo** → `Insert City.md` (città/villaggio) o `Insert Map.md` (mappa): blocco `zoommap` con l'immagine in `y_Assets/`, poi **Population**, **Ruler**, **Notes**, e le liste `# NPCs:` e `# Locations:` con i link.
-- **Sessione** → non esiste ancora un template di sessione in `w_Templates/`: va creato (sezione 11). Come riferimento di struttura si usa `0. Scratch Notes/Session Note (Lazy DM).md`, con Characters, Strong Start, Scenes, Secret and Clues, Fantastic Locations, NPCs, Monsters, Treasure, Session Notes. Le note di sessione reali sono più cronologiche: `**Data:**` con la data in-world e `[[Calendar of Harptos]]`, poi le scene come `# Scena N - [[Luogo]]`.
+- **Sessione** → `Session Template.md`: Giocata il (data reale di gioco), Data (data in-world), Presenti, TODO con i promemoria 🔴🟠🔵, un'apertura da leggere al tavolo (sotto le 200 parole), Scene con Agenda, Bang, Location, NPCs e Information to share, un blocco *Incontro* dentro ogni scena con il link alla nota di incontro, poi Fine Sessione (Scoperte e indizi, Ganci per la prossima sessione) e Note del DM. Le note di sessione già scritte (Session 0–3) hanno una struttura più libera: si adeguano al template solo su richiesta.
 - **Scena** → `Insert Scene.md`: Scene Title, Agenda, Bang, Location, Characters, End.
 - **Incontro** → nota `Session N - Encounter <Luogo>.md` con i mostri linkati o con `Insert Monster.md` (statblock di un mostro ufficiale).
 - **Mostro personalizzato** → `Insert Monster (Custom).md`: il file va salvato in `x_Mechanics/bestiary/` con nome `nome-custom.md`, e richiamato dalle note con `![[nome-custom]]`.
@@ -201,3 +201,13 @@ Letta da `.obsidian/`. Claude non la modifica.
   - `livePreview: false`: le note si aprono in modalità sorgente.
 - **Scorciatoie**: `Alt+T` inserisce un template; `Alt+E` alterna anteprima e modifica.
 - **Sync**: il plugin core `sync` è attivo. Con Obsidian Sync e git insieme, possono nascere conflitti: fare pull prima di lavorare con Claude e commit dopo.
+
+## 14. Stato della campagna
+
+Aggiornare questa sezione alla fine di ogni sessione.
+
+- **Sessioni giocate:** Session 0 (festa di Highharvestide, 30 Eleint 1491 DR), Session 1 (2 Marpenoth), Session 2 (5 Marpenoth), Session 3 (5 Marpenoth, pomeriggio).
+- **Session 4:** in preparazione. La data in-world è ancora da definire.
+- **Prossimo evento dichiarato:** il primo Bastion Turn (promemoria 🔴 in Session 3).
+- **Ultima scena di Session 3:** Avvicinandosi a Nightstone, verso Waterdeep.
+- **Fili aperti dai promemoria:** dinamiche dell'incontro a Thornhold; Bastione (infermeria, tempio di Helm); i Lizardfolk che si fanno più aggressivi prima dell'inverno.
