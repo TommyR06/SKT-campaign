@@ -1,1 +1,0 @@
-Fratello morto di Draciar.

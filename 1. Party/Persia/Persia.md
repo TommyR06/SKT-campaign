@@ -7,6 +7,70 @@ template: non specificato
 
 ![[IMG-Persia.jpg]]
 
+
+## Scheda
+
+| Voce | Valore |
+|---|---|
+| Classe | Monk |
+| Sottoclasse | Shadow |
+| Specie | Elf - Drow |
+| Background | Wayfarer |
+| Livello | 5 |
+| CA | 16 |
+| PF massimi | 34 |
+| Dadi vita | 5d8 |
+| Bonus competenza | +3 |
+| Iniziativa | +3 |
+| Velocità | 40 ft (60 ft nell'oscurità) |
+| Percezione passiva | 13 |
+
+## Caratteristiche
+
+| Caratteristica | Punteggio | Mod. | Tiro salvezza |
+|---|---|---|---|
+| Forza | 12 | +1 | +4 |
+| Destrezza | 17 | +3 | +6 |
+| Costituzione | 13 | +1 | +1 |
+| Intelligenza | 10 | +0 | +0 |
+| Saggezza | 16 | +3 | +3 |
+| Carisma | 8 | -1 | -1 |
+
+## Abilità
+
+Atletica +4, Acrobazia +6, Furtività +6, Intuizione +6, Sopravvivenza +6
+
+## Attacchi
+
+| Arma | Bonus | Danno | Note |
+|---|---|---|---|
+| 2x Unarmed Strike | 1d20 + Prof + Dex | 1d8 + Dex | Azione bonus: Unarmed Strike |
+
+## Incantesimi
+
+- **Caratteristica:** Saggezza (modificatore +3) — **CD per Focus Point:** 8 + WIS + PRO (14)
+
+| Liv. | Incantesimo |
+|---|---|
+| 0 | Dancing Lights |
+| 1 | Faerie Fire |
+| 1 | Disguise Self |
+| 2 | Darkness |
+| 2 | Invisibility |
+
+## Tratti
+
+- **Focus Point:** livello monaco per riposo breve/lungo
+- **Uncanny Metabolism:** una volta per riposo lungo, recupera tutti i FP e cura Lv monaco + 1d martial arts
+- **Deflect Attacks:** reazione, riduce danni di 1d10 + Dex + Lv; 1 FP per Due martial arts die come danno
+- **Slow Fall:** reazione alla caduta, riduce il danno di Lv monaco × 5
+- **Stunning Strike:** 1 FP; TS Cos o stunnato, altrimenti velocità dimezzata e vantaggio sul prossimo attacco
+- **Tratti della specie:** Darkvision (180 ft); vantaggio ai TS contro charmed
+- **Talenti:** Lucky (dal background)
+- **Competenze:** armi semplici e da marziale con proprietà Light; strumenti: Thieves, Leatherworker
+
+## Note
+
 Ha due Displacement Beast domestiche: [[Peste e Carestia]]
 
 ### Level 3: Primal Companion 
