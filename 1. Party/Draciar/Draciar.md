@@ -1,6 +1,8 @@
 ---
 aliases:
  - Draciar
+status: bozza
+template: non specificato
 ---
 
 ![[IMG-Draciar-armor.jpg|300]]

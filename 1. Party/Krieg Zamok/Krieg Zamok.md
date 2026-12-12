@@ -1,6 +1,8 @@
 ---
 aliases:
  - Krieg
+status: bozza
+template: non specificato
 ---
 
 ![[IMG-Krieg.jpg|400]]

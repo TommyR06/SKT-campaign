@@ -1,6 +1,8 @@
 ---
 aliases:
  - Lyra
+status: bozza
+template: non specificato
 ---
 
 ![[IMG-Lyra.JPG]]

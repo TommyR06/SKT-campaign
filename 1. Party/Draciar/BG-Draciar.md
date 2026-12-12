@@ -1,3 +1,7 @@
+---
+status: bozza
+template: non specificato
+---
 Draciar non ha mai avuto bisogno di molte parole per farsi capire. Per lui, il valore di una persona si misura nelle scelte che compie, nella lealtà che dimostra e nella capacità di restare in piedi quando tutto intorno sembra crollare. È sempre stato un guerriero prima di ogni altra cosa: concreto, tenace e abituato ad affidare più alle proprie mani che alle promesse degli altri.  
   
 Per molto tempo, quelle mani hanno impugnato armi per mestiere. Lui e suo fratello Raebrim erano mercenari, compagni d’armi e, prima ancora, inseparabili. Entrambi conoscevano i rischi della loro vita e nessuno dei due si illudeva che ogni incarico sarebbe finito bene. Eppure, affrontavano il mondo con una fiducia semplice e solida: finché fossero rimasti l’uno accanto all’altro, avrebbero trovato il modo di cavarsela.  

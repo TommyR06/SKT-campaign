@@ -1,3 +1,7 @@
+---
+status: bozza
+template: non specificato
+---
 # Initial Specifications for everyone
 
 **Score pool:** 15, 14, 13, 12 ,10 ,8

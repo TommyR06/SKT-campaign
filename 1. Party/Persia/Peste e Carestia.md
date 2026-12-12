@@ -2,6 +2,8 @@
 aliases:
  - Peste
  - Carestia
+status: bozza
+template: non specificato
 ---
 
 Displacemente Beasts domestiche di [[Persia]].

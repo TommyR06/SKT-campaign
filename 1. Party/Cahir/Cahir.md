@@ -1,6 +1,8 @@
 ---
 aliases:
  - Cahir
+status: bozza
+template: non specificato
 ---
 
 ![[IMG-Cahir.jpg]]

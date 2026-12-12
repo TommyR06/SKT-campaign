@@ -1,6 +1,8 @@
 ---
 aliases:
  - Persia
+status: bozza
+template: non specificato
 ---
 
 ![[IMG-Persia.jpg]]

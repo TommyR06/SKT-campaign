@@ -1,3 +1,7 @@
+---
+status: bozza
+template: non specificato
+---
 
 ##### Magic Items Awarded by Level
 | Character Level (Tier of Play) | Common Items | Uncommon Items | Rare Items | Very Rare Items | Legendary Items | All Items |

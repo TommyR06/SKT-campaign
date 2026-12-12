@@ -1,3 +1,7 @@
+---
+status: bozza
+template: non specificato
+---
 Krieg Zàmok## Giovanni Guerra Lucchetti
 
 Giovanni Guerra Lucchetti non ha mai conosciuto i propri genitori.
